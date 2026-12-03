@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/logo.png" width="96" alt="HyperSIM Logo">
+<img src="docs/brand-logo.png" width="96" alt="HyperSIM Logo">
 
 # HyperSIM
 
