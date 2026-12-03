@@ -7,9 +7,10 @@
 [![framework](https://img.shields.io/badge/LSPosed-required-8A2BE2)](#安装)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-<img src="docs/screenshots/home.jpg" width="320" alt="HyperSIM 主页：中国广电卡通用流量 50.26 GB、话费余额 11.28 元">
+<img src="docs/screenshots/home.jpg" width="300" alt="HyperSIM 主页：中国广电卡通用流量 50.26 GB、话费余额 11.28 元">
+<img src="docs/screenshots/control_center.jpg" width="300" alt="控制中心移动数据卡片：双卡分别显示剩余流量与余额">
 
-<sub>中国广电卡 · SIM 2 单独识别，余量与话费直接展示，可一键跳转运营商 App。</sub>
+<sub>左：模块主页，余量与话费直接展示，可一键跳转运营商 App；右：控制中心「移动数据」卡片，双卡按 SIM 分别识别。</sub>
 
 ## 它解决什么
 
