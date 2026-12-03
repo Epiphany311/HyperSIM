@@ -13,7 +13,22 @@
 
 </div>
 
-@@SHOTS## 🎯 它解决什么
+## 📱 效果预览
+
+<div align="center">
+
+<img src="docs/screenshots/home_mobile.jpg" width="300" alt="移动卡主页：通用流量、定向/省内流量、话费余额">
+<img src="docs/screenshots/home_broadcast.jpg" width="300" alt="广电卡主页：通用流量与话费余额">
+
+<img src="docs/screenshots/control_center.jpg" width="300" alt="控制中心移动数据卡片：双卡分别显示剩余流量与余额">
+<img src="docs/screenshots/recommend.jpg" width="300" alt="推荐项目页：四套模块置顶，在线浏览 Xposed 开源项目">
+
+<img src="docs/screenshots/message_board.jpg" width="300" alt="留言板：发言、回复、归属地与来源端展示">
+<img src="docs/screenshots/about.jpg" width="300" alt="关于页：版本与作者">
+
+</div>
+
+## 🎯 它解决什么
 
 在澎湃控制中心显示中国移动、中国电信、中国联通和中国广电的流量余量与话费余额。
 
